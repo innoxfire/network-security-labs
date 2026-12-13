@@ -1,0 +1,15 @@
+# Course attachments and secrets — never committed
+*.pcap
+*.pcapng
+*.pem
+*.crt
+*.key
+*.hc22000
+*.auth
+netsec.auth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
